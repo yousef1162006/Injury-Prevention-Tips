@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="languages">
+        <item>🇸🇦 العربية</item>
+        <item>🇬🇧 English</item>
+        <item>🇫🇷 Français</item>
+        <item>🇪🇸 Español</item>
+        <item>🇩🇪 Deutsch</item>
+    </string-array>
+
+    <string-array name="language_codes">
+        <item>ar</item>
+        <item>en</item>
+        <item>fr</item>
+        <item>es</item>
+        <item>de</item>
+    </string-array>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Verletzungspräventionssystem</string>
+
+    <!-- Header -->
+    <string name="app_title">🛡️ Verletzungspräventionssystem</string>
+
+    <!-- Buttons -->
+    <string name="btn_generate_plan">📋 Vollständigen Plan Generieren</string>
+    <string name="btn_brain_check">🧠 2-Minuten Gehirn-Check</string>
+    <string name="btn_posture_audit">🧘 Haltungsanalyse</string>
+    <string name="btn_breathing">🌬️ Atemtechnik</string>
+
+    <!-- Result Placeholder -->
+    <string name="result_placeholder">👋 Willkommen!\n\nDrücke einen Button, um Ergebnisse anzuzeigen</string>
+
+    <!-- Final Wisdom -->
+    <string name="final_wisdom">Ein gesunder Geist in einem gesunden Körper\nTrainiere klug, bleib sicher 💪</string>
+</resources>

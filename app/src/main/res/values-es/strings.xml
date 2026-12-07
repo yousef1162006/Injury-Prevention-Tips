@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Sistema de Prevención de Lesiones</string>
+
+    <!-- Header -->
+    <string name="app_title">🛡️ Sistema de Prevención</string>
+
+    <!-- Buttons -->
+    <string name="btn_generate_plan">📋 Plan Completo</string>
+    <string name="btn_brain_check">🧠 Control Cerebral 2 min</string>
+    <string name="btn_posture_audit">🧘 Auditoría de Postura</string>
+    <string name="btn_breathing">🌬️ Técnica de Respiración</string>
+
+    <!-- Result Placeholder -->
+    <string name="result_placeholder">👋 ¡Bienvenido!\n\nPresiona cualquier botón para ver los resultados</string>
+
+    <!-- Final Wisdom -->
+    <string name="final_wisdom">Mente sana en cuerpo sano\nEntrena inteligentemente, mantente seguro 💪</string>
+</resources>

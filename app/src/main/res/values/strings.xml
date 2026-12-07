@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">نظام الوقاية من الإصابات</string>
+
+    <!-- Header -->
+    <string name="app_title">🛡️ نظام الوقاية من الإصابات</string>
+
+    <!-- Buttons -->
+    <string name="btn_generate_plan">📋 خطة وقائية كاملة</string>
+    <string name="btn_brain_check">🧠 فحص الدقيقتين</string>
+    <string name="btn_posture_audit">🧘 فحص الوضعية</string>
+    <string name="btn_breathing">🌬️ تقنية التنفس</string>
+
+    <!-- Result Placeholder -->
+    <string name="result_placeholder">👋 مرحباً!\n\nاضغط على أي زر لعرض النتيجة</string>
+
+    <!-- Final Wisdom -->
+    <string name="final_wisdom">العقل السليم في الجسم السليم\nتمرن بذكاء، كن آمناً 💪</string>
+</resources>
